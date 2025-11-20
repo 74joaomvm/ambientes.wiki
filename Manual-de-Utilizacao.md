@@ -1,8 +1,6 @@
 
 ---
 
-### 🔹 PÁGINA 3 – **Manual de Utilização**  
-
 ```markdown
 # 📑 Manual de Utilização
 
