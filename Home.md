@@ -1,30 +1,24 @@
 # 🧾 Sistema de Consola para uma Tabacaria
 
-Bem-vindo à Wiki oficial do projeto **Tabacaria – Sistema de Consola**.  
-Aqui encontrarás toda a documentação técnica, instruções de instalação, uso e detalhes da arquitetura do sistema.
+Bem-vindo à Wiki do projeto **Tabacaria (Consola em Python)**.
+
+Este projeto foi desenvolvido no âmbito da UC **Ambientes de Desenvolvimento Colaborativo** e consiste numa aplicação em consola para gestão de uma tabacaria, com base de dados SQLite.
 
 ---
 
-## 📘 Sobre o Projeto
-Este sistema foi desenvolvido no âmbito da unidade curricular **Ambientes de Desenvolvimento Colaborativo**.  
-O objetivo é simular a gestão de uma tabacaria através de um programa em Python ligado a uma base de dados SQL.
+## 📚 Páginas da documentação
 
----
-
-## 📚 Índice da Documentação
-- [Instalação e Configuração](Instalação-e-Configuração)
-- [Manual de Utilização](Manual-de-Utilização)
-- [Estrutura da Base de Dados](Estrutura-da-Base-de-Dados)
+- [Instalação e Configuração](Instalacao-e-Configuracao)
+- [Manual de Utilização](Manual-de-Utilizacao)
+- [Base de Dados](Base-de-Dados)
 - [Funcionalidades](Funcionalidades)
-- [Arquitetura & Notas Técnicas](Arquitetura-&-Notas-Técnicas)
-- [Roadmap](Roadmap)
-- [FAQ](FAQ)
+- [Sobre o Projeto](Sobre-o-Projeto)
 
 ---
 
-## 👨‍💻 Equipa de Desenvolvimento
+## 👨‍💻 Equipa
+
 - 74joaomvm  
 - DanielNascimentoo  
 - zezima000  
 - Migueldc76  
-
